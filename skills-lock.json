@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "ad-creative": {
+      "commit": "5d01d5428862c4d2c2ffb86338088886c6b0f97f",
+      "computedHash": "025b5dba83be31ae40798ef3645a54f52a7cee70929579ddf3ed11d0268842b5",
+      "skillPath": "skills/ads/ad-creative/SKILL.md",
+      "source": "superamped/ai-marketing-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
